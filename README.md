@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Saturday 10 Oct 2026, second run.** The Friday night run failed as a test of the plan. The report is [tn10-storm-2026-10-09/build/RUN-REPORT.md](tn10-storm-2026-10-09/build/RUN-REPORT.md). Same plan, new clock: first gate 06:15 UTC, rehearsal 06:30–07:00 UTC, T0 07:00 UTC, end 15:00 UTC. Both GO files carry this clock.
 >
 > Why the night failed: the desk step file was put back on the voided 21:00 UTC clock, so the restart (gate 21:45, T0 22:30, end 06:30) never stayed in force. From 21:52 UTC the desk ran that old clock and stopped at 05:00 UTC. Locus kaspad aborted at about 01:28 UTC (`Rust cannot catch foreign exceptions`). The long hold after that was not a real load. Keel's 19:30–20:06 UTC stall, and the bot holding that stale lag, is why the 21:00 start was voided. That stall is closed. A lag pause still needs a fresh sink read.
@@ -132,3 +136,12 @@ All under [STP-KAS](https://github.com/STP-KAS). Private repos are linked for th
 ---
 
 Si vis pacem, para bellum.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
